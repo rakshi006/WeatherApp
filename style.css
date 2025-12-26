@@ -1,0 +1,92 @@
+
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.weatherForm{
+    position: relative;
+    width: fit-content;
+    height: fit-content;
+}
+
+.cityInput{
+    font-size: 2rem;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+
+#Submit{
+    font-size: 2rem;
+    border-radius: 10px;
+    background-color: rgba(0, 128, 0, 0.585);
+    color: white;
+}
+
+.card{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 10px;
+    background:linear-gradient(180deg,rgb(226, 167, 59),rgba(24, 24, 237, 0.586));
+    border-radius:10px ;
+    width: 400px;
+    height: auto;
+    padding: 20px;
+}
+
+.card *{
+    margin:0;
+}
+
+.cityName{
+    font-size: 2.5rem;
+    text-align: center;
+    font-family:monospace;
+    color: rgba(7, 6, 6, 0.822);
+    padding: 10px;
+}
+
+.temperature{
+    font-size: 2.5rem;
+    text-align: center;
+    font-family: Helvetica, sans-serif;
+    font-style: italic;
+    color:rgb(15, 6, 6);
+    padding: 10px;
+}
+
+.humidity{
+    font-size: 1.1rem;
+    text-align: center;
+    font-style: oblique 15deg;
+    font-family:"Playwrite HU",cursive;
+    color:rgb(15, 6, 6);
+    padding: 10px;
+}
+
+.descDisplay{
+    font-size: 1.20rem;
+    text-align: center;
+    font-weight: 500;
+    font-family: "Playfair Display",serif;
+    color:rgb(15, 6, 6);
+    padding: 10px;    
+}
+
+.emoji{
+    font-size: 4rem;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:rgb(15, 6, 6);
+    padding: 10px;
+}
+
+
+
